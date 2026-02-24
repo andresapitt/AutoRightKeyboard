@@ -1,0 +1,10 @@
+D:\Development\Andres\rightkeyboard\RightKeyboard-master\RightKeyboard\bin\Release\RightKeyboard.exe
+D:\Development\Andres\rightkeyboard\RightKeyboard-master\RightKeyboard\bin\Release\RightKeyboard.pdb
+D:\Development\Andres\rightkeyboard\RightKeyboard-master\RightKeyboard\obj\Release\RightKeyboard.csproj.AssemblyReference.cache
+D:\Development\Andres\rightkeyboard\RightKeyboard-master\RightKeyboard\obj\Release\RightKeyboard.LayoutSelectionDialog.resources
+D:\Development\Andres\rightkeyboard\RightKeyboard-master\RightKeyboard\obj\Release\RightKeyboard.MainForm.resources
+D:\Development\Andres\rightkeyboard\RightKeyboard-master\RightKeyboard\obj\Release\RightKeyboard.Properties.Resources.resources
+D:\Development\Andres\rightkeyboard\RightKeyboard-master\RightKeyboard\obj\Release\RightKeyboard.csproj.GenerateResource.cache
+D:\Development\Andres\rightkeyboard\RightKeyboard-master\RightKeyboard\obj\Release\RightKeyboard.csproj.CoreCompileInputs.cache
+D:\Development\Andres\rightkeyboard\RightKeyboard-master\RightKeyboard\obj\Release\RightKeyboard.exe
+D:\Development\Andres\rightkeyboard\RightKeyboard-master\RightKeyboard\obj\Release\RightKeyboard.pdb
